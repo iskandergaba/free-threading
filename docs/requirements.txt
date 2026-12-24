@@ -40,7 +40,7 @@ markupsafe==3.0.4 ; python_full_version >= '3.12'
     # via jinja2
 packaging==26.4 ; python_full_version >= '3.12'
     # via sphinx
-pygments==2.21.0 ; python_full_version >= '3.12'
+pygments==2.21.1 ; python_full_version >= '3.12'
     # via sphinx
 python-docs-theme==2026.9.1 ; python_full_version >= '3.12'
 pyyaml==6.0.5 ; python_full_version >= '3.12'
